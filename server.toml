@@ -1,0 +1,17 @@
+listen = "0.0.0.0:4000"
+fallback = "127.0.0.1:80"
+cert = "/etc/letsencrypt/live/example.com/fullchain.pem"
+key = "/etc/letsencrypt/live/example.com/privkey.pem"
+
+# Локальный endpoint метрик Prometheus (оставь пустым "", чтобы отключить)
+metrics_listen = "127.0.0.1:9100"
+
+# Лимиты и таймауты
+max_connections = 2048
+handshake_timeout_secs = 5
+idle_timeout_secs = 300
+reload_check_secs = 60
+
+[[users]]
+name = "artem"
+token = "замени_на_длинный_случайный_пароль"

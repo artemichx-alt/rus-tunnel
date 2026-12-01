@@ -1,0 +1,17 @@
+[workspace]
+members = ["protocol", "core", "server", "client-gui"]
+exclude = ["core-android"]
+resolver = "2"
+
+[workspace.dependencies]
+anyhow = "1"
+tokio = { version = "1", features = ["full"] }
+tokio-util = { version = "0.7", features = ["compat"] }
+futures = "0.3"
+yamux = "0.12"
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring", "tls12"] }
+sha2 = "0.10"
+rand = "0.8"
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
