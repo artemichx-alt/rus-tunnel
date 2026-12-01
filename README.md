@@ -21,11 +21,6 @@ cargo build --release -p client-gui
 ## Кросс-сборка сервера с macOS под Linux
 ```bash
 cargo zigbuild --release -p server --target x86_64-unknown-linux-musl
-scp target/x86_64-unknown-linux-musl/release/server root@example.com:/root/server.new
-```
-На сервере:
-```bash
-systemctl stop rus-tunnel && mv /root/server.new /root/server && chmod +x /root/server && systemctl start rus-tunnel
 ```
 
 ## Включение TCP BBR на VPS (рекомендуется)
